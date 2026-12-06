@@ -1,14 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="72" viewBox="0 0 360 72" role="img" aria-labelledby="title desc">
   <title id="title">Outaouais Sport Inclusif</title>
-  <desc id="desc">Logo Outaouais Sport Inclusif avec une lettre O et un athlète en mouvement</desc>
+  <desc id="desc">Logo Outaouais Sport Inclusif avec un O circulaire et un athlète en mouvement</desc>
   <g transform="translate(4 4)">
-    <circle cx="32" cy="32" r="29" fill="none" stroke="#12314a" stroke-width="11"/>
-    <path d="M9 43c8-4 17-7 27-8 8-1 15 0 23 4" fill="none" stroke="#c9a227" stroke-width="4.5" stroke-linecap="round"/>
-    <path d="M8 49c10-5 21-8 32-9 7-1 13 0 19 3" fill="none" stroke="#c9a227" stroke-width="3" stroke-linecap="round"/>
-    <circle cx="38" cy="18" r="4" fill="#12314a"/>
-    <path d="M34 23l-8 9 10 5-12 12" fill="none" stroke="#12314a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M26 32l10-3 8 7 8-5" fill="none" stroke="#12314a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M36 37l-9 9 10 7" fill="none" stroke="#12314a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M32 3A29 29 0 1 1 14 52A29 29 0 0 1 32 3Zm0 11A18 18 0 1 0 32 61A18 18 0 0 0 32 14Z" fill="#12314a" fill-rule="evenodd"/>
+    <path d="M8 43c8-8 18-12 29-12 7 0 13 2 19 6" fill="none" stroke="#c9a227" stroke-width="4" stroke-linecap="round"/>
+    <path d="M7 49c9-9 20-13 32-13 7 0 13 2 18 5" fill="none" stroke="#c9a227" stroke-width="3" stroke-linecap="round"/>
+    <path d="M10 55c9-8 20-12 31-11 6 0 11 2 15 5" fill="none" stroke="#c9a227" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M31 31l9-7 7 7 9-7" fill="none" stroke="#12314a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M40 24l-8 10-11 10" fill="none" stroke="#12314a" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M32 34l-9 12 9 8" fill="none" stroke="#12314a" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M32 34l12 10-8 10" fill="none" stroke="#12314a" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="43" cy="16" r="5" fill="#12314a"/>
   </g>
   <g fill="#12314a" font-family="Montserrat, Arial, sans-serif">
     <text x="84" y="31" font-size="20" font-weight="800" letter-spacing="0.7">OUTAOUAIS</text>
