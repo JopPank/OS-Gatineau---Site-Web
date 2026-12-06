@@ -151,14 +151,14 @@ function calendarContent() {
                 title: bilingual('Jeux scolaires', 'School Games'),
                 timing: bilingual('2027 · période inconnue', '2027 · period unknown'),
                 text: bilingual('Envisager un nouveau soutien aux Jeux scolaires de la région. La polyvalente Le Carrefour est le lieu de l’édition précédente uniquement.', 'Consider supporting the region’s School Games again. Polyvalente Le Carrefour is only the previous edition’s venue.'),
-                next: bilingual('Valider la reconduction avec OSQ et les écoles, puis préciser l’aide attendue de la section.', 'Validate recurrence with OSQ and the schools, then define the support expected from the section.')
+                next: bilingual('Valider la reconduction avec les écoles et les responsables du programme, puis préciser l’aide attendue de la section.', 'Validate recurrence with the schools and program leads, then define the support expected from the section.')
             },
             {
                 id: 'canadian', period: 'undated', category: 'sport', status: 'verify',
                 title: bilingual('Jeux canadiens d’été — vérification du cycle', 'Canadian Summer Games — check the event cycle'),
                 timing: bilingual('Aucune édition 2027 présumée', 'No 2027 edition assumed'),
                 text: bilingual('Conserver un point de suivi pour vérifier la prochaine édition et les possibilités de sélection. Ne pas reconduire automatiquement les Jeux ni le lieu de Medicine Hat.', 'Keep a follow-up item to check the next edition and selection opportunities. Do not automatically repeat the Games or the Medicine Hat venue.'),
-                next: bilingual('Vérifier le cycle officiel auprès d’OSQ avant d’ajouter une date ou une participation.', 'Check the official cycle with OSQ before adding a date or participation.')
+                next: bilingual('Vérifier le cycle officiel auprès des organisateurs avant d’ajouter une date ou une participation.', 'Check the official cycle with the organizers before adding a date or participation.')
             },
             {
                 id: 'social-one', period: 'undated', category: 'community', status: 'proposed',

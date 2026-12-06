@@ -4,7 +4,7 @@
     <link rel="icon" type="image/svg+xml" sizes="any" href="favicon.svg">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>OS Gatineau - Olympiques Spéciaux</title>
+    <title>OS Gatineau - Sport inclusif dans l’Outaouais</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preload" as="image" href="hero-athletes.jpg" fetchpriority="high">
@@ -30,7 +30,7 @@
             
             <!-- Logo & Title -->
             <a href="#" class="flex items-center min-w-0">
-                <img src="Logo-OSQ-Center-Outaouais-Center-Black.svg" alt="Logo d'Olympiques Spéciaux Québec - Centre Outaouais" width="218" height="275" class="h-16 w-auto object-contain flex-shrink-0">
+                <img src="site-brand.svg" alt="Logo OS Gatineau" width="280" height="72" class="h-16 w-auto object-contain flex-shrink-0">
             </a>
 
             <!-- Desktop Navigation Links -->
@@ -51,8 +51,8 @@
                     <svg class="w-3.5 h-3.5 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129"></path></svg>
                     <span x-text="lang === 'fr' ? 'EN' : 'FR'"></span>
                 </button>
-                <a href="https://www.facebook.com/OlympiqueSpeciauxGatineauOutaouais" target="_blank" rel="noreferrer" class="inline-flex items-center justify-center bg-[#12314A] text-white font-bold text-[10px] uppercase tracking-wider px-3 py-2 rounded-lg shadow hover:bg-[#0d263b] transition">
-                    Facebook
+                <a href="#contact" class="inline-flex items-center justify-center bg-[#12314A] text-white font-bold text-[10px] uppercase tracking-wider px-3 py-2 rounded-lg shadow hover:bg-[#0d263b] transition">
+                    Nous joindre
                 </a>
                 <button @click="formType = 'donation'; modalOpen = true" class="bg-[#C9A227] text-white font-bold text-[10px] uppercase tracking-wider px-4 py-2 rounded-lg shadow hover:bg-[#b38f1d] transition" x-text="lang === 'fr' ? 'Faire un don' : 'Donate'">Faire un don</button>
             </div>
@@ -78,7 +78,7 @@
             <a href="gallery.html" :href="'gallery.html?lang=' + lang" @click="mobileMenuOpen = false" class="block font-medium text-gray-700" x-text="lang === 'fr' ? 'Galerie' : 'Gallery'">Galerie</a>
             <a href="support.html" @click="mobileMenuOpen = false" class="block font-medium text-gray-700" x-text="lang === 'fr' ? 'Soutien' : 'Support'">Soutien</a>
             <a href="#contact" @click="mobileMenuOpen = false" class="block font-medium text-gray-700" x-text="lang === 'fr' ? 'Nous joindre' : 'Contact'">Nous joindre</a>
-            <a href="https://www.facebook.com/OlympiqueSpeciauxGatineauOutaouais" target="_blank" rel="noreferrer" @click="mobileMenuOpen = false" class="block font-medium text-gray-700">Facebook</a>
+            <a href="#contact" @click="mobileMenuOpen = false" class="block font-medium text-gray-700">Nous joindre</a>
             <button @click="formType = 'donation'; modalOpen = true; mobileMenuOpen = false" class="block w-full bg-amber-500 text-white font-bold text-xs uppercase tracking-wider py-2.5 rounded-lg text-center">Faire un don</button>
         </div>
     </header>
@@ -90,8 +90,8 @@
             <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white drop-shadow-[0_2px_12px_rgba(0,0,0,0.5)]" x-text="lang === 'fr' ? 'Enrichir des vies grâce au pouvoir du sport' : 'Enriching Lives Through The Power of Sport'">
                 Enrichir des vies grâce au pouvoir du sport
             </h1>
-            <p class="text-lg sm:text-xl text-gray-100 max-w-2xl mx-auto font-normal drop-shadow-[0_1px_8px_rgba(0,0,0,0.4)]" x-text="lang === 'fr' ? 'OS Gatineau fait partie d\'Olympiques Spéciaux Québec et crée des moments d\'appartenance, de santé et de succès pour nos athlètes et leurs familles.' : 'OS Gatineau is part of Special Olympics Quebec and creates moments of belonging, health, and achievement for our athletes and their families.'">
-                OS Gatineau fait partie d’Olympiques Spéciaux Québec et crée des moments d’appartenance, de santé et de succès pour nos athlètes et leurs familles.
+            <p class="text-lg sm:text-xl text-gray-100 max-w-2xl mx-auto font-normal drop-shadow-[0_1px_8px_rgba(0,0,0,0.4)]" x-text="lang === 'fr' ? 'OS Gatineau crée des moments d\'appartenance, de santé et de succès pour les athlètes et les familles de l’Outaouais.' : 'OS Gatineau creates moments of belonging, health, and achievement for athletes and families in the Outaouais.'">
+                OS Gatineau crée des moments d’appartenance, de santé et de succès pour les athlètes et les familles de l’Outaouais.
             </p>
             <div class="flex flex-col sm:flex-row justify-center items-stretch gap-4 pt-4">
                 <button @click="formType = 'athlete'; modalOpen = true" class="hero-cta bg-[#C9A227] hover:bg-[#b38f1d] text-[#12314A] font-extrabold px-8 py-3.5 rounded-lg shadow-lg transition duration-200 transform hover:-translate-y-0.5 hover:shadow-xl text-center whitespace-nowrap" x-text="lang === 'fr' ? 'Je veux devenir athlète' : 'Become an Athlete'">Je veux devenir athlète</button>
@@ -463,17 +463,17 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
                 <div class="flex items-start gap-4 mb-4">
-                    <img src="Logo-OSQ-Center-Outaouais-Center-Black.svg" alt="Logo d'Olympiques Spéciaux Québec - Centre Outaouais" width="218" height="275" loading="lazy" decoding="async" class="h-20 w-auto shrink-0 object-contain bg-white p-1">
-                    <p class="flex-1 text-gray-400 text-sm leading-relaxed" x-text="lang === 'fr' ? 'Section locale affiliée à Olympiques Spéciaux Québec, offrant des programmes sportifs adaptés dans la région de l\'Outaouais.' : 'Local chapter affiliated with Special Olympics Quebec, providing adapted sports programs in the Outaouais region.'">
-                        Section locale affiliée à Olympiques Spéciaux Québec.
+                    <img src="site-brand.svg" alt="Logo OS Gatineau" width="280" height="72" loading="lazy" decoding="async" class="h-20 w-auto shrink-0 object-contain bg-white p-1">
+                    <p class="flex-1 text-gray-400 text-sm leading-relaxed" x-text="lang === 'fr' ? 'OS Gatineau offre des programmes sportifs adaptés dans la région de l’Outaouais.' : 'OS Gatineau provides adapted sports programs in the Outaouais region.'">
+                        OS Gatineau offre des programmes sportifs adaptés dans la région de l’Outaouais.
                     </p>
                 </div>
                 <div>
                     <h4 class="font-bold text-white uppercase tracking-wider text-xs mb-4" x-text="lang === 'fr' ? 'Contactez-nous' : 'Contact Us'">Contactez-nous</h4>
                     <p class="text-gray-400 text-sm">Gatineau, QC, Canada</p>
-                    <p class="text-gray-400 text-sm mt-2">Email: olympiquesspeciaux.gatineau@gmail.com</p>
-                    <a href="https://www.facebook.com/OlympiqueSpeciauxGatineauOutaouais" target="_blank" rel="noreferrer" class="mt-4 inline-block text-[#7cc1ff] hover:text-white text-sm font-medium transition">
-                        Facebook: Olympiques Spéciaux Gatineau
+                    <p class="text-gray-400 text-sm mt-2">Email: jop@jopism.com</p>
+                    <a href="mailto:jop@jopism.com" class="mt-4 inline-block text-[#7cc1ff] hover:text-white text-sm font-medium transition">
+                        Écrire à OS Gatineau
                     </a>
                     <div class="mt-4 flex space-x-3">
                         <button @click="modalOpen = true" class="bg-[#C9A227] hover:bg-[#b38f1d] text-white text-xs font-bold uppercase tracking-wider px-4 py-2 rounded transition" x-text="lang === 'fr' ? 'Nous écrire' : 'Write to us'">Nous écrire</button>
@@ -493,7 +493,7 @@
                 </div>
             </div>
             <div class="border-t border-slate-800 pt-8 text-center text-xs text-gray-500">
-                <p>&copy; 2026 OS Gatineau. <span x-text="lang === 'fr' ? 'Tous droits réservés. Fièrement inspiré par la mission d\'Olympiques Spéciaux.' : 'All rights reserved. Proudly inspired by the Special Olympics mission.'">Tous droits réservés.</span></p>
+                <p>&copy; 2026 OS Gatineau. <span x-text="lang === 'fr' ? 'Tous droits réservés. Le sport pour tous.' : 'All rights reserved. Sport for everyone.'">Tous droits réservés. Le sport pour tous.</span></p>
             </div>
         </div>
     </footer>
@@ -532,7 +532,7 @@
                     'Sport ou intérêt: ' + values.sport + '\n' +
                     'Groupe d’âge / date de naissance: ' + values.ageGroup + '\n\n' +
                     'Message: ' + (values.message || 'Aucun commentaire ajouté.');
-                window.location.href = 'mailto:olympiquesspeciaux.gatineau@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+                window.location.href = 'mailto:jop@jopism.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
             " class="space-y-4">
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>

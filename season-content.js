@@ -29,9 +29,9 @@ function seasonContent() {
                     { tag: 'Sports d’hiver', title: 'Raquette et ski de fond à Québec', text: 'Bravo aux athlètes de la section qui ont participé aux championnats provinciaux de raquette et de ski de fond. Leur engagement fait la fierté de notre communauté.' },
                     { tag: 'Sport unifié', title: 'Grand Défi Unifié à Montréal', text: 'Au complexe sportif de l’Université McGill, nos athlètes ont pris part à un rassemblement sportif unifié. Le transport offert par le Relais des jeunes Gatinois, avec l’appui de Guylain Hotte, a constitué une aide précieuse.' },
                     { tag: 'Natation', title: 'Deux représentantes au provincial', text: 'Félicitations à nos deux athlètes qui ont représenté la section au championnat provincial de natation, et merci aux personnes qui les accompagnent.' },
-                    { tag: 'Sport scolaire', title: 'Jeux scolaires au Carrefour', text: 'Lucy et Gerry Mulligan ont soutenu James d’OSQ lors des Jeux scolaires à la polyvalente Le Carrefour, un événement réunissant plusieurs écoles de la région.' },
+                    { tag: 'Sport scolaire', title: 'Jeux scolaires au Carrefour', text: 'Lucy et Gerry Mulligan ont soutenu James lors des Jeux scolaires à la polyvalente Le Carrefour, un événement réunissant plusieurs écoles de la région.' },
                     { tag: 'Début juin 2026', title: 'Athlétisme provincial à Montréal', text: 'Nos athlètes ont participé au championnat provincial d’athlétisme. Une belle occasion de progresser, de se dépasser et de célébrer chaque parcours.' },
-                    { tag: 'Jeux canadiens d’été', title: 'L’Outaouais à Medicine Hat', text: 'Deux athlètes de l’Outaouais ont représenté la région aux Jeux canadiens d’été d’Olympiques spéciaux, en Alberta. Lucy y a contribué comme adjointe aux opérations pour Équipe Québec.' }
+                    { tag: 'Jeux canadiens d’été', title: 'L’Outaouais à Medicine Hat', text: 'Deux athlètes de l’Outaouais ont représenté la région aux Jeux canadiens d’été en Alberta. Lucy y a contribué comme adjointe aux opérations pour Équipe Québec.' }
                 ],
                 sportsTitle: 'Nos sports en mouvement',
                 sports: [
@@ -118,9 +118,9 @@ function seasonContent() {
                     { tag: 'Winter sports', title: 'Snowshoeing and cross-country skiing in Québec City', text: 'Congratulations to the section’s athletes who took part in the provincial snowshoeing and cross-country skiing championships. Their dedication makes our community proud.' },
                     { tag: 'Unified sport', title: 'Grand Défi Unifié in Montréal', text: 'Our athletes joined a unified sporting event at McGill University’s sports complex. Transportation donated by Relais des jeunes Gatinois, with support from Guylain Hotte, provided valuable assistance.' },
                     { tag: 'Swimming', title: 'Two representatives at provincials', text: 'Congratulations to the two athletes who represented our section at the provincial swimming championship, and thank you to everyone supporting them.' },
-                    { tag: 'School sport', title: 'School Games at Le Carrefour', text: 'Lucy and Gerry Mulligan supported James from OSQ during the School Games at Polyvalente Le Carrefour, bringing together several schools from the region.' },
+                    { tag: 'School sport', title: 'School Games at Le Carrefour', text: 'Lucy and Gerry Mulligan supported James during the School Games at Polyvalente Le Carrefour, bringing together several schools from the region.' },
                     { tag: 'Early June 2026', title: 'Provincial track and field in Montréal', text: 'Our athletes took part in the provincial track and field championship: an opportunity to improve, challenge themselves, and celebrate every journey.' },
-                    { tag: 'Canadian Summer Games', title: 'Outaouais in Medicine Hat', text: 'Two Outaouais athletes represented the region at the Special Olympics Canadian Summer Games in Alberta. Lucy contributed as assistant to operations for Team Québec.' }
+                    { tag: 'Canadian Summer Games', title: 'Outaouais in Medicine Hat', text: 'Two Outaouais athletes represented the region at the Canadian Summer Games in Alberta. Lucy contributed as assistant to operations for Team Québec.' }
                 ],
                 sportsTitle: 'Our sports are moving forward',
                 sports: [
