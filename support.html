@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="fr" x-data="{ lang: 'fr' }" :lang="lang">
 <head>
-    <link rel="icon" type="image/svg+xml" sizes="any" href="favicon.svg">
+    <link rel="icon" type="image/png" sizes="128x128" href="favicon.png">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sport Inclusif Outaouais - Support</title>
@@ -15,12 +15,12 @@
 </head>
 <body class="bg-gray-50 text-gray-800 antialiased" data-page-language="support">
     <header class="bg-white shadow-md sticky top-0 z-50 border-b border-[#eadb9d]">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+        <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
             <a href="index.html" class="flex items-center">
-                <img src="site-brand.svg" alt="Logo de Sport Inclusif Outaouais" width="360" height="72" class="h-16 w-auto object-contain">
+                <img src="site-logo.png" alt="Logo de Sport Inclusif Outaouais" width="1460" height="372" class="h-16 w-auto object-contain">
             </a>
 
-            <nav class="hidden md:flex items-center justify-center gap-6 font-semibold text-[11px] xl:text-xs tracking-wide whitespace-nowrap">
+            <nav class="hidden 2xl:flex items-center justify-center gap-6 font-semibold text-[11px] xl:text-xs tracking-wide whitespace-nowrap">
                 <a href="index.html#about" class="text-slate-700 hover:text-[#C9A227] transition">Mission</a>
                 <a href="index.html#events" class="text-slate-700 hover:text-[#C9A227] transition">Activités</a>
                 <a href="index.html#sports" class="text-slate-700 hover:text-[#C9A227] transition">Participez</a>
@@ -31,19 +31,19 @@
                 <a href="index.html#contact" class="text-slate-700 hover:text-[#C9A227] transition">Nous joindre</a>
             </nav>
 
-            <div class="hidden md:flex items-center space-x-4">
+            <div class="hidden 2xl:flex items-center space-x-4">
                 <button type="button" data-language-toggle class="flex items-center space-x-1 text-xs font-bold border border-gray-300 rounded-full px-3 py-1.5 hover:bg-gray-100 transition" aria-label="Switch to English">
                     <svg class="w-4 h-4 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129"></path></svg>
                     <span x-text="lang === 'fr' ? 'EN' : 'FR'"></span>
                 </button>
                 <a href="#support" class="bg-[#C9A227] text-white font-bold text-xs uppercase tracking-wider px-5 py-2.5 rounded-lg shadow hover:bg-[#b38e1d] transition">Faire un don</a>
             </div>
-            <div class="flex items-center gap-3 md:hidden">
+            <div class="flex items-center gap-3 2xl:hidden">
                 <button type="button" data-language-toggle class="text-xs font-bold border border-gray-300 rounded-full px-2.5 py-1.5" aria-label="Switch to English">EN</button>
                 <button type="button" data-menu-toggle aria-controls="support-mobile-menu" aria-expanded="false" class="text-[#12314A] text-2xl leading-none" aria-label="Ouvrir le menu">&#9776;</button>
             </div>
         </div>
-        <nav id="support-mobile-menu" class="site-mobile-menu md:hidden bg-white px-4 pb-4" aria-label="Navigation mobile">
+        <nav id="support-mobile-menu" class="site-mobile-menu 2xl:hidden bg-white px-4 pb-4" aria-label="Navigation mobile">
             <a href="index.html#about" class="font-semibold text-gray-700">Mission</a>
             <a href="index.html#events" class="font-semibold text-gray-700">Activités</a>
             <a href="index.html#sports" class="font-semibold text-gray-700">Participez</a>
@@ -51,6 +51,7 @@
             <a href="portal.html" class="font-bold text-[#12314A]">Espace athlète</a>
             <a href="gallery.html" class="font-semibold text-gray-700">Galerie</a>
             <a href="index.html#contact" class="font-semibold text-gray-700">Nous joindre</a>
+            <a href="#support" class="font-bold text-[#12314A]">Faire un don</a>
         </nav>
     </header>
 
@@ -122,8 +123,8 @@
     <footer id="contact" class="bg-slate-900 text-white py-16">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
-                <div class="flex items-start gap-4 mb-4">
-                    <img src="site-brand.svg" alt="Logo de Sport Inclusif Outaouais" width="360" height="72" loading="lazy" decoding="async" class="h-20 w-auto shrink-0 object-contain bg-white p-1">
+                <div class="flex flex-col items-start gap-4 mb-4">
+                    <img src="site-logo.png" alt="Logo de Sport Inclusif Outaouais" width="1460" height="372" loading="lazy" decoding="async" class="h-20 w-auto shrink-0 object-contain bg-white p-1">
                     <p class="flex-1 text-gray-400 text-sm leading-relaxed">Sport Inclusif Outaouais offre des programmes sportifs adaptés dans la région de l’Outaouais.</p>
                 </div>
                 <div>
