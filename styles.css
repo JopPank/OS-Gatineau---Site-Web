@@ -1,24 +1,24 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
 
 :root {
-    --os-navy: #12314a;
-    --os-navy-deep: #0d263b;
-    --os-gold: #c9a227;
-    --os-gold-light: #f5e7ae;
-    --os-cream: #f7f3ea;
-    --os-ink: #162533;
-    --os-line: #eadb9d;
+    --gsi-navy: #12314a;
+    --gsi-navy-deep: #0d263b;
+    --gsi-gold: #c9a227;
+    --gsi-gold-light: #f5e7ae;
+    --gsi-cream: #f7f3ea;
+    --gsi-ink: #162533;
+    --gsi-line: #eadb9d;
 }
 
 html { scroll-behavior: smooth; }
 body {
     font-family: 'DM Sans', sans-serif;
-    color: var(--os-ink);
-    background-color: var(--os-cream);
+    color: var(--gsi-ink);
+    background-color: var(--gsi-cream);
 }
 h1, h2, h3, h4, .font-extrabold, .font-black { font-family: 'Plus Jakarta Sans', sans-serif; }
 
-::selection { background: var(--os-gold-light); color: var(--os-navy-deep); }
+::selection { background: var(--gsi-gold-light); color: var(--gsi-navy-deep); }
 :focus-visible { outline: 3px solid #f0c94b; outline-offset: 3px; }
 [x-cloak] { display: none !important; }
 .skip-link {
@@ -26,7 +26,7 @@ h1, h2, h3, h4, .font-extrabold, .font-black { font-family: 'Plus Jakarta Sans',
     left: 1rem;
     top: -5rem;
     z-index: 100;
-    background: var(--os-navy);
+    background: var(--gsi-navy);
     color: #fff;
     padding: 0.75rem 1rem;
     border-radius: 0.5rem;
@@ -108,14 +108,14 @@ button, a { -webkit-tap-highlight-color: transparent; }
     border-radius: 999px;
     padding: 0.4rem 0.75rem;
     background: #f7f3ea;
-    color: var(--os-navy);
+    color: var(--gsi-navy);
     font-size: 0.72rem;
     font-weight: 800;
     letter-spacing: 0.055em;
     line-height: 1.35;
     text-transform: uppercase;
 }
-.activity-card--featured .activity-day { background: #ffffff1c; color: var(--os-gold-light); }
+.activity-card--featured .activity-day { background: #ffffff1c; color: var(--gsi-gold-light); }
 .activity-icon {
     display: grid;
     width: 3.25rem;
@@ -125,15 +125,15 @@ button, a { -webkit-tap-highlight-color: transparent; }
     border: 1px solid #c9a22755;
     border-radius: 1rem;
     background: #fff9e6;
-    color: var(--os-navy);
+    color: var(--gsi-navy);
     transition: transform 280ms ease, background-color 280ms ease;
 }
 .activity-icon svg { width: 2.25rem; height: 2.25rem; }
-.activity-card--featured .activity-icon { border-color: #f5e7ae55; background: #ffffff12; color: var(--os-gold-light); }
+.activity-card--featured .activity-icon { border-color: #f5e7ae55; background: #ffffff12; color: var(--gsi-gold-light); }
 .activity-card-content { margin-block: 1.5rem; }
 .activity-kicker { margin: 0 0 0.45rem; color: #80620b; font-size: 0.75rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; }
-.activity-card--featured .activity-kicker { color: var(--os-gold-light); }
-.activity-card h3 { margin: 0; color: var(--os-navy); font-size: clamp(1.5rem, 2.6vw, 2rem); font-weight: 800; letter-spacing: -0.035em; line-height: 1.2; }
+.activity-card--featured .activity-kicker { color: var(--gsi-gold-light); }
+.activity-card h3 { margin: 0; color: var(--gsi-navy); font-size: clamp(1.5rem, 2.6vw, 2rem); font-weight: 800; letter-spacing: -0.035em; line-height: 1.2; }
 .activity-card--featured h3 { color: white; font-size: clamp(2.2rem, 4vw, 3.4rem); }
 .activity-venue { margin: 0.6rem 0 0; color: #526170; font-size: 0.96rem; line-height: 1.6; }
 .activity-card--featured .activity-venue { color: #dce5eb; font-size: 1.05rem; }
@@ -143,7 +143,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
     justify-content: space-between;
     gap: 0.75rem;
     margin-top: auto;
-    color: var(--os-navy);
+    color: var(--gsi-navy);
     font-size: 0.82rem;
     font-weight: 700;
     line-height: 1.55;
@@ -153,11 +153,11 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .activity-location svg { width: 1.25rem; height: 1.25rem; flex: 0 0 auto; transition: transform 220ms ease; }
 .activity-card--featured .activity-location { color: #fff; }
 .activity-card--featured .activity-location span { text-decoration-color: #f5e7aeaa; }
-.activity-card:focus-within { border-color: var(--os-gold); box-shadow: 0 16px 42px #12314a20, 0 0 0 1px #c9a22755, 0 0 32px #c9a22724; }
+.activity-card:focus-within { border-color: var(--gsi-gold); box-shadow: 0 16px 42px #12314a20, 0 0 0 1px #c9a22755, 0 0 32px #c9a22724; }
 .activity-card:focus-visible { outline: 3px solid #f0c94b; outline-offset: 4px; }
 .activity-card:focus-within .activity-location svg { transform: translateX(4px); }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
-    .activity-card:hover { transform: translateY(-6px); border-color: var(--os-gold); box-shadow: 0 18px 44px #12314a20, 0 0 0 1px #c9a22755, 0 0 34px #c9a22724; }
+    .activity-card:hover { transform: translateY(-6px); border-color: var(--gsi-gold); box-shadow: 0 18px 44px #12314a20, 0 0 0 1px #c9a22755, 0 0 34px #c9a22724; }
     .activity-card:hover::before { opacity: 1; }
     .activity-card:hover .activity-icon { transform: rotate(-5deg) scale(1.05); }
     .activity-card:hover .activity-location svg { transform: translateX(4px); }
@@ -168,7 +168,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .card-clickable .card-link::after { position: absolute; z-index: 1; inset: 0; border-radius: inherit; content: ""; }
 .card-clickable .card-link:focus-visible { outline: none; }
 .card-clickable:focus-within { outline: 3px solid #f0c94b; outline-offset: 3px; }
-.card-clickable:hover { border-color: var(--os-gold); box-shadow: 0 14px 34px #12314a1c, 0 0 26px #c9a2271f; }
+.card-clickable:hover { border-color: var(--gsi-gold); box-shadow: 0 14px 34px #12314a1c, 0 0 26px #c9a2271f; }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
     .card-clickable:hover { transform: translateY(-4px); }
 }
@@ -184,7 +184,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 
 .site-mobile-menu {
     display: none;
-    border-top: 1px solid var(--os-line);
+    border-top: 1px solid var(--gsi-line);
 }
 .site-mobile-menu.is-open { display: block; }
 .site-mobile-menu a { min-height: 44px; display: flex; align-items: center; }
@@ -200,14 +200,14 @@ button, a { -webkit-tap-highlight-color: transparent; }
     border: 1px solid #d8dee5;
     border-radius: 999px;
     background: #fff;
-    color: var(--os-navy);
+    color: var(--gsi-navy);
     cursor: pointer;
     font-weight: 700;
     padding: 0.65rem 1rem;
     transition: background-color 160ms ease, color 160ms ease, transform 160ms ease;
 }
 .filter-button:hover { transform: translateY(-1px); }
-.filter-button.is-active, .filter-button:hover { background: var(--os-navy); color: #fff; }
+.filter-button.is-active, .filter-button:hover { background: var(--gsi-navy); color: #fff; }
 .athlete-card.is-hidden { display: none; }
 
 .form-status { margin-top: 1rem; padding: 0.85rem 1rem; border-radius: 0.75rem; font-size: 0.9rem; }
@@ -221,77 +221,77 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .season-page { margin: 0; }
 .season-page *, .season-feature * { box-sizing: border-box; }
 .season-container { width: min(100% - 2rem, 1120px); margin-inline: auto; }
-.season-header { border-bottom: 1px solid var(--os-line); }
+.season-header { border-bottom: 1px solid var(--gsi-line); }
 .season-header-inner, .season-header-actions { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
 .season-header-inner { padding-block: 0.75rem; }
 .season-logo { display: block; height: 64px; width: auto; }
-.season-header-actions a, .season-jump-links a, .season-link { color: var(--os-navy); font-weight: 700; text-underline-offset: 4px; }
-.season-language { border: 1px solid var(--os-navy); border-radius: 2rem; padding: 0.65rem 1rem; background: white; color: var(--os-navy); font: inherit; font-weight: 700; cursor: pointer; min-height: 44px; }
-.season-hero, .season-thanks { background: var(--os-navy); color: white; padding: clamp(3rem, 7vw, 5.5rem) 0; border-bottom: 4px solid var(--os-gold); }
+.season-header-actions a, .season-jump-links a, .season-link { color: var(--gsi-navy); font-weight: 700; text-underline-offset: 4px; }
+.season-language { border: 1px solid var(--gsi-navy); border-radius: 2rem; padding: 0.65rem 1rem; background: white; color: var(--gsi-navy); font: inherit; font-weight: 700; cursor: pointer; min-height: 44px; }
+.season-hero, .season-thanks { background: var(--gsi-navy); color: white; padding: clamp(3rem, 7vw, 5.5rem) 0; border-bottom: 4px solid var(--gsi-gold); }
 .season-hero { background-image: radial-gradient(ellipse at top right, #285875, transparent 65%); }
-.season-eyebrow { color: var(--os-navy); font-size: 0.8rem; line-height: 1.5; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; }
-.season-hero .season-eyebrow { color: var(--os-gold-light); }
+.season-eyebrow { color: var(--gsi-navy); font-size: 0.8rem; line-height: 1.5; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; }
+.season-hero .season-eyebrow { color: var(--gsi-gold-light); }
 .season-hero h1 { font-size: clamp(2.5rem, 7vw, 4.5rem); line-height: 1.1; margin: 1rem 0; letter-spacing: -0.04em; }
 .season-lead { max-width: 700px; font-size: 1.2rem; line-height: 1.8; }
-.season-review-note { margin: 2rem 0; padding: 1.25rem 1.5rem; border: 1px solid var(--os-gold); border-left: 5px solid var(--os-gold); border-radius: 0.75rem; background: #fff9e6; color: var(--os-ink); }
+.season-review-note { margin: 2rem 0; padding: 1.25rem 1.5rem; border: 1px solid var(--gsi-gold); border-left: 5px solid var(--gsi-gold); border-radius: 0.75rem; background: #fff9e6; color: var(--gsi-ink); }
 .season-review-note h2 { font-size: 1rem; margin: 0 0 0.5rem; }
 .season-review-note p { margin: 0; font-size: 0.95rem; line-height: 1.75; }
-.season-jump-links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; border-bottom: 1px solid var(--os-line); padding-bottom: 1.5rem; }
+.season-jump-links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; border-bottom: 1px solid var(--gsi-line); padding-bottom: 1.5rem; }
 .season-jump-links a { padding-block: 0.75rem; }
 .season-section { padding-block: 2.5rem; }
 .season-section h2, .season-feature h2, .season-thanks h2 { font-size: clamp(1.65rem, 4vw, 2.25rem); line-height: 1.25; margin: 0 0 1rem; font-weight: 800; }
 .season-section-intro { margin: 0 0 1.5rem; max-width: 800px; line-height: 1.8; color: #475569; }
 .season-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
 .season-grid-two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.season-card { background: white; border: 1px solid var(--os-line); border-radius: 1rem; padding: 1.5rem; box-shadow: 0 3px 12px #12314a06; }
-.season-card h3 { font-size: 1.2rem; line-height: 1.4; margin: 0.75rem 0; font-weight: 800; color: var(--os-navy); }
+.season-card { background: white; border: 1px solid var(--gsi-line); border-radius: 1rem; padding: 1.5rem; box-shadow: 0 3px 12px #12314a06; }
+.season-card h3 { font-size: 1.2rem; line-height: 1.4; margin: 0.75rem 0; font-weight: 800; color: var(--gsi-navy); }
 .season-card p { line-height: 1.8; margin: 0.75rem 0 0; }
 .season-card .season-eyebrow { margin-top: 0; }
-.season-status { display: inline-block; margin-top: 0 !important; background: var(--os-gold-light); color: var(--os-navy-deep); font-size: 0.85rem; font-weight: 700; border-radius: 0.5rem; padding: 0.3rem 0.65rem; }
-.season-card .season-role { font-size: 0.95rem; font-weight: 700; color: var(--os-navy); }
+.season-status { display: inline-block; margin-top: 0 !important; background: var(--gsi-gold-light); color: var(--gsi-navy-deep); font-size: 0.85rem; font-weight: 700; border-radius: 0.5rem; padding: 0.3rem 0.65rem; }
+.season-card .season-role { font-size: 0.95rem; font-weight: 700; color: var(--gsi-navy); }
 .season-target { border-top: 1px solid #e2e8f0; padding-top: 1rem; font-size: 0.95rem; font-weight: 600; }
-.season-button { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0.85rem 1.25rem; border-radius: 0.65rem; background: var(--os-navy); color: white; font-weight: 700; text-decoration: none; line-height: 1.5; text-align: center; }
-.season-button:hover { background: var(--os-navy-deep); }
-.season-thanks .season-button { background: var(--os-gold-light); color: var(--os-navy-deep); }
+.season-button { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0.85rem 1.25rem; border-radius: 0.65rem; background: var(--gsi-navy); color: white; font-weight: 700; text-decoration: none; line-height: 1.5; text-align: center; }
+.season-button:hover { background: var(--gsi-navy-deep); }
+.season-thanks .season-button { background: var(--gsi-gold-light); color: var(--gsi-navy-deep); }
 .season-thanks p { max-width: 800px; line-height: 1.9; margin-bottom: 1.5rem; }
 .season-link { display: inline-block; margin-top: 1.5rem; padding-block: 0.5rem; }
 .season-footer { text-align: center; font-size: 0.9rem; padding: 1.5rem 1rem; }
-.season-feature { padding-block: 3rem; background: var(--os-cream); border-top: 1px solid var(--os-line); }
+.season-feature { padding-block: 3rem; background: var(--gsi-cream); border-top: 1px solid var(--gsi-line); }
 .season-feature .season-feature-intro { max-width: 720px; margin-bottom: 1.5rem; line-height: 1.8; }
 .season-feature .season-button { margin-top: 1.5rem; }
 .gallery-title { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.2; margin: 0 0 1rem; }
 .gallery-grid { margin-block: 2rem; }
-.gallery-grid figure { position: relative; margin: 0; background: white; border: 1px solid var(--os-line); border-radius: 1rem; overflow: hidden; }
+.gallery-grid figure { position: relative; margin: 0; background: white; border: 1px solid var(--gsi-line); border-radius: 1rem; overflow: hidden; }
 .gallery-grid figure > a::after { position: absolute; inset: 0; content: ""; }
-.gallery-grid figure:hover { border-color: var(--os-gold); box-shadow: 0 14px 34px #12314a1c, 0 0 26px #c9a2271f; }
+.gallery-grid figure:hover { border-color: var(--gsi-gold); box-shadow: 0 14px 34px #12314a1c, 0 0 26px #c9a2271f; }
 .gallery-grid a { display: block; }
 .gallery-grid img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; background: #e8edf1; }
 .gallery-grid figcaption { padding: 1rem; line-height: 1.6; font-weight: 600; }
-.outlook-section { margin-block: 2.5rem; border: 1px solid var(--os-line); border-radius: 1.25rem; background: #eef3f5; overflow: hidden; }
-.outlook-header { padding: clamp(1.5rem, 4vw, 3rem); background: var(--os-navy); color: white; border-bottom: 4px solid var(--os-gold); }
-.outlook-header .season-eyebrow { color: var(--os-gold-light); }
+.outlook-section { margin-block: 2.5rem; border: 1px solid var(--gsi-line); border-radius: 1.25rem; background: #eef3f5; overflow: hidden; }
+.outlook-header { padding: clamp(1.5rem, 4vw, 3rem); background: var(--gsi-navy); color: white; border-bottom: 4px solid var(--gsi-gold); }
+.outlook-header .season-eyebrow { color: var(--gsi-gold-light); }
 .outlook-header h2 { font-size: clamp(2rem, 5vw, 3.25rem); line-height: 1.2; margin: 0.75rem 0 1rem; }
 .outlook-header > p:last-child { max-width: 780px; line-height: 1.9; font-size: 1.1rem; margin-bottom: 0; }
 .outlook-body { padding: clamp(1rem, 3vw, 2rem); }
 .outlook-body > .season-review-note { margin-top: 0; line-height: 1.8; }
-.outlook-subheading { font-size: 1.4rem; line-height: 1.4; color: var(--os-navy); margin: 2rem 0 1rem; }
-.outlook-section h4 { font-size: 1.15rem; line-height: 1.5; color: var(--os-navy); margin: 0.75rem 0; }
-.outlook-milestones { list-style: none; padding: 0 0 0 1.25rem; border-left: 3px solid var(--os-gold); margin: 1.5rem 0 2.5rem; }
+.outlook-subheading { font-size: 1.4rem; line-height: 1.4; color: var(--gsi-navy); margin: 2rem 0 1rem; }
+.outlook-section h4 { font-size: 1.15rem; line-height: 1.5; color: var(--gsi-navy); margin: 0.75rem 0; }
+.outlook-milestones { list-style: none; padding: 0 0 0 1.25rem; border-left: 3px solid var(--gsi-gold); margin: 1.5rem 0 2.5rem; }
 .outlook-milestones li { padding-block: 0.25rem 1rem; }
 .outlook-milestones p { line-height: 1.8; margin: 0; }
 .outlook-details { padding-left: 1.25rem; margin: 1rem 0; }
 .outlook-details li { line-height: 1.8; margin-block: 0.75rem; }
 .outlook-contact { margin: 1.5rem 0 0 1rem; }
 .planner-controls { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
-.planner-controls label { display: grid; gap: 0.5rem; font-weight: 700; color: var(--os-navy); }
-.planner-controls select { width: 100%; min-width: 0; min-height: 48px; padding: 0.75rem; border: 1px solid #94a3b8; border-radius: 0.5rem; background: white; color: var(--os-ink); font: inherit; }
+.planner-controls label { display: grid; gap: 0.5rem; font-weight: 700; color: var(--gsi-navy); }
+.planner-controls select { width: 100%; min-width: 0; min-height: 48px; padding: 0.75rem; border: 1px solid #94a3b8; border-radius: 0.5rem; background: white; color: var(--gsi-ink); font: inherit; }
 .planner-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.25rem; }
-.planner-actions button { font: inherit; font-weight: 700; cursor: pointer; border: 1px solid var(--os-navy); }
+.planner-actions button { font: inherit; font-weight: 700; cursor: pointer; border: 1px solid var(--gsi-navy); }
 .planner-count { font-weight: 700; margin-block: 1.5rem; }
 .planner-group { margin-block: 2.5rem; }
-.planner-group h2 { font-size: 1.5rem; border-bottom: 2px solid var(--os-gold); padding-bottom: 0.75rem; }
+.planner-group h2 { font-size: 1.5rem; border-bottom: 2px solid var(--gsi-gold); padding-bottom: 0.75rem; }
 .planner-event dl { margin-top: 1rem; line-height: 1.6; font-size: 0.95rem; }
-.planner-event dt { font-weight: 700; color: var(--os-navy); margin-top: 0.75rem; }
+.planner-event dt { font-weight: 700; color: var(--gsi-navy); margin-top: 0.75rem; }
 .planner-event dd { margin: 0.25rem 0 0; }
 .season-review-note .planner-national-note { margin-top: 1rem; font-weight: 700; }
 @media print {
