@@ -1,10 +1,10 @@
 # Avis de confidentialité du portail des athlètes
 
-**Brouillon à faire approuver par Outaouais Sport Inclusif et à faire réviser au besoin par un conseiller juridique ou responsable de la protection des renseignements personnels.**
+**Brouillon à faire approuver par Sport Inclusif Outaouais et à faire réviser au besoin par un conseiller juridique ou responsable de la protection des renseignements personnels.**
 
 ## Responsable
 
-Outaouais Sport Inclusif est responsable de la gestion des renseignements recueillis dans le portail privé.
+Sport Inclusif Outaouais est responsable de la gestion des renseignements recueillis dans le portail privé.
 
 Contact : **[nom du responsable]**  
 Courriel : **[adresse courriel officielle]**
@@ -28,7 +28,7 @@ Les athlètes voient seulement les programmes qui leur sont attribués. Les entr
 
 ## Conservation et suppression
 
-Outaouais Sport Inclusif définira une durée de conservation raisonnable. Les comptes et documents seront supprimés ou désactivés lorsqu’ils ne sont plus nécessaires, lorsqu’un athlète quitte le programme, ou lorsqu’une demande valide est reçue, sous réserve des obligations applicables.
+Sport Inclusif Outaouais définira une durée de conservation raisonnable. Les comptes et documents seront supprimés ou désactivés lorsqu’ils ne sont plus nécessaires, lorsqu’un athlète quitte le programme, ou lorsqu’une demande valide est reçue, sous réserve des obligations applicables.
 
 ## Sécurité
 

@@ -7,7 +7,7 @@ function calendarContent() {
         period: 'all',
         copy: {
             fr: {
-                title: 'Outaouais Sport Inclusif — Calendrier prévisionnel 2027',
+                title: 'Sport Inclusif Outaouais — Calendrier prévisionnel 2027',
                 heading: 'Une année pour participer, ensemble.',
                 eyebrow: 'Calendrier prévisionnel · 2027',
                 intro: 'Compétitions, rencontres et nouveaux projets : une vue d’ensemble pour préparer la prochaine année.',
@@ -29,7 +29,7 @@ function calendarContent() {
                 reset: 'Réinitialiser les filtres', rights: 'Tous droits réservés.'
             },
             en: {
-                title: 'Outaouais Sport Inclusif — 2027 planning calendar',
+                title: 'Sport Inclusif Outaouais — 2027 planning calendar',
                 heading: 'A year to participate, together.',
                 eyebrow: 'Planning calendar · 2027',
                 intro: 'Competitions, gatherings, and new projects: an overview to help prepare for the year ahead.',
@@ -220,7 +220,7 @@ function calendarContent() {
             const url = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8;' }));
             const link = document.createElement('a');
             link.href = url;
-            link.download = 'Outaouais-Sport-Inclusif-2027-' + this.lang + '.csv';
+            link.download = 'Sport-Inclusif-Outaouais-2027-' + this.lang + '.csv';
             document.body.appendChild(link);
             link.click();
             link.remove();

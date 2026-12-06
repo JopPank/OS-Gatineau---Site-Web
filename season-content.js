@@ -2,7 +2,7 @@ function seasonContent() {
     return {
         copy: {
             fr: {
-                title: 'Outaouais Sport Inclusif — Bilan et perspectives',
+                title: 'Sport Inclusif Outaouais — Bilan et perspectives',
                 community: 'Notre communauté',
                 heading: 'Une communauté en plein élan',
                 intro: 'Des moments de fierté, des liens qui grandissent et de nouveaux projets pour nos athlètes.',
@@ -24,7 +24,7 @@ function seasonContent() {
                 highlights: [
                     { tag: 'Communauté', title: 'Défi Ours polaire — 2e édition', text: 'Une journée ensoleillée et mémorable, portée par les participants, les familles et les bénévoles. Merci à toutes les personnes qui ont relevé le défi !' },
                     { tag: 'Vie sociale', title: 'Un barbecue pour lancer la saison', text: 'Musique, partage et attention aux besoins alimentaires des athlètes ont marqué cette nouvelle initiative. Baseball adapté Gatineau a offert une grande partie de la nourriture, avec le soutien de bénévoles aux barbecues. Une expérience à renouveler !' },
-                    { tag: 'Avril 2026', title: 'Grand Rendez-vous de l’autisme', text: 'Lucy et Gerry Mulligan, directeur de Outaouais Sport Inclusif, ont participé à cet événement de la Western Quebec School Board à l’école Philemon Wright. Les échanges ont ouvert des pistes de collaboration en basketball et en soccer.' },
+                    { tag: 'Avril 2026', title: 'Grand Rendez-vous de l’autisme', text: 'Lucy et Gerry Mulligan, directeur de Sport Inclusif Outaouais, ont participé à cet événement de la Western Quebec School Board à l’école Philemon Wright. Les échanges ont ouvert des pistes de collaboration en basketball et en soccer.' },
                     { tag: 'Début mars 2026', title: 'Le ski alpin provincial à Gatineau', text: 'Gatineau a accueilli le championnat provincial de ski alpin sous la direction de l’entraîneur-chef Marc. Des bénévoles de la section ont prêté main-forte à son équipe.' },
                     { tag: 'Sports d’hiver', title: 'Raquette et ski de fond à Québec', text: 'Bravo aux athlètes de la section qui ont participé aux championnats provinciaux de raquette et de ski de fond. Leur engagement fait la fierté de notre communauté.' },
                     { tag: 'Sport unifié', title: 'Grand Défi Unifié à Montréal', text: 'Au complexe sportif de l’Université McGill, nos athlètes ont pris part à un rassemblement sportif unifié. Le transport offert par le Relais des jeunes Gatinois, avec l’appui de Guylain Hotte, a constitué une aide précieuse.' },
@@ -67,7 +67,7 @@ function seasonContent() {
                 teamTitle: 'Conseil d’administration et collaborateurs',
                 teamIntro: 'La direction, le conseil et les collaborateurs réunis pour accompagner les athlètes et faire grandir notre section. Les postes non renseignés et les nouveaux rôles restent à confirmer.',
                 team: [
-                    { name: 'Gerry Mulligan', role: 'Directeur d’Outaouais Sport Inclusif', text: 'Engagé dans la vie communautaire, les événements et le développement de la section.' },
+                    { name: 'Gerry Mulligan', role: 'Directeur de Sport Inclusif Outaouais', text: 'Engagé dans la vie communautaire, les événements et le développement de la section.' },
                     { name: 'Nom à confirmer', role: 'Vice-présidence', text: 'La personne responsable et sa présentation seront ajoutées après confirmation.' },
                     { name: 'Nom à confirmer', role: 'Trésorerie', text: 'La personne responsable et sa présentation seront ajoutées après confirmation.' },
                     { name: 'Marie-Chantal', role: 'Soutien administratif · en formation', text: 'En formation pour appuyer Mylène au secrétariat administratif.' },
@@ -91,7 +91,7 @@ function seasonContent() {
                 rights: 'Tous droits réservés.'
             },
             en: {
-                title: 'Outaouais Sport Inclusif — Season review and outlook',
+                title: 'Sport Inclusif Outaouais — Season review and outlook',
                 community: 'Our community',
                 heading: 'A community moving forward',
                 intro: 'Proud moments, stronger connections, and new projects for our athletes.',
@@ -113,7 +113,7 @@ function seasonContent() {
                 highlights: [
                     { tag: 'Community', title: 'Polar Bear Challenge — 2nd edition', text: 'A memorable, sunny day made possible by participants, families, and volunteers. Thank you to everyone who took on the challenge!' },
                     { tag: 'Social connection', title: 'A barbecue to kick off the season', text: 'Music, sharing, and attention to athletes’ dietary needs made this new initiative special. Baseball adapté Gatineau donated much of the food, with volunteers helping at the grills. An experience worth repeating!' },
-                    { tag: 'April 2026', title: 'Grand Rendez-vous de l’autisme', text: 'Lucy and Outaouais Sport Inclusif Director Gerry Mulligan attended this Western Quebec School Board event at Philemon Wright school. Conversations opened up possibilities for basketball and soccer collaborations.' },
+                    { tag: 'April 2026', title: 'Grand Rendez-vous de l’autisme', text: 'Lucy and Sport Inclusif Outaouais Director Gerry Mulligan attended this Western Quebec School Board event at Philemon Wright school. Conversations opened up possibilities for basketball and soccer collaborations.' },
                     { tag: 'Early March 2026', title: 'Provincial alpine skiing in Gatineau', text: 'Gatineau hosted the provincial alpine skiing championship under head coach Marc’s leadership. Volunteers from the section helped support his team.' },
                     { tag: 'Winter sports', title: 'Snowshoeing and cross-country skiing in Québec City', text: 'Congratulations to the section’s athletes who took part in the provincial snowshoeing and cross-country skiing championships. Their dedication makes our community proud.' },
                     { tag: 'Unified sport', title: 'Grand Défi Unifié in Montréal', text: 'Our athletes joined a unified sporting event at McGill University’s sports complex. Transportation donated by Relais des jeunes Gatinois, with support from Guylain Hotte, provided valuable assistance.' },
@@ -156,7 +156,7 @@ function seasonContent() {
                 teamTitle: 'Leadership, board and collaborators',
                 teamIntro: 'Our director, board and collaborators working together to support athletes and help our section grow. Unnamed positions and new roles still need confirmation.',
                 team: [
-                    { name: 'Gerry Mulligan', role: 'Outaouais Sport Inclusif Director', text: 'Involved in community life, events, and the development of the section.' },
+                    { name: 'Gerry Mulligan', role: 'Sport Inclusif Outaouais Director', text: 'Involved in community life, events, and the development of the section.' },
                     { name: 'Name to be confirmed', role: 'Vice-President', text: 'The person responsible and their introduction will be added after confirmation.' },
                     { name: 'Name to be confirmed', role: 'Treasurer', text: 'The person responsible and their introduction will be added after confirmation.' },
                     { name: 'Marie-Chantal', role: 'Administrative support · in training', text: 'Training to support Mylène with administrative secretarial work.' },
