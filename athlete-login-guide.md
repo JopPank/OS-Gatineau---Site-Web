@@ -2,7 +2,7 @@
 
 ## Avant la première connexion
 
-Vous recevrez une invitation ou des identifiants de connexion de Gatineau Sport Inclusif. Ne partagez jamais votre mot de passe.
+Vous recevrez une invitation ou des identifiants de connexion de Outaouais Sport Inclusif. Ne partagez jamais votre mot de passe.
 
 Adresse du portail : **[adresse du portail]**
 
@@ -16,7 +16,7 @@ Adresse du portail : **[adresse du portail]**
 
 ## Mot de passe oublié
 
-Utilisez le lien de récupération fourni par Gatineau Sport Inclusif ou contactez : **[adresse courriel officielle]**.
+Utilisez le lien de récupération fourni par Outaouais Sport Inclusif ou contactez : **[adresse courriel officielle]**.
 
 ## Utilisation sécuritaire
 
